@@ -1,16 +1,24 @@
-## Hi there 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="logo-dark.png">
+  <img alt="Webbinger Team" src="logo-light.png" width="420">
+</picture>
 
-<!--
-**webbingerteam-design/webbingerteam-design** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Any type of website, built before you pay.
 
-Here are some ideas to get you started:
+We're a small team in Galle, Sri Lanka. We make websites for guesthouses, villas, cafés, shops, clinics and other local businesses.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**How it works**
+
+1. We build a demo of your website.
+2. We show it to you on your phone.
+3. If you like it, we finish it. If you don't, you don't pay a rupee.
+
+**Prices**
+
+Websites start at LKR 25,000. [See all plans and monthly care](https://www.webbingerteam.dpdns.org)
+
+**Talk to us**
+
+- WhatsApp: [+94 78 620 3230](https://wa.me/94786203230)
+- Website: [webbingerteam.dpdns.org](https://www.webbingerteam.dpdns.org)
+- [Facebook](https://www.facebook.com/profile.php?id=61597086942139) · [Instagram](https://www.instagram.com/webbinger.team/)
