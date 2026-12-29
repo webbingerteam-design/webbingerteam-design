@@ -20,6 +20,7 @@ Websites start at LKR 25,000. [See all plans and monthly care](https://www.webbi
 **Our projects**
 
 - [Flatleaf](https://github.com/mevinuu08/flatleaf): a free document scanner for Android, iPhone and iPad. No account, no ads, works offline.
+- [WebDock](https://github.com/mevinuu08/webdock): turns any website into its own app. Free for Windows, macOS, Linux and Android.
 - [AsteriskNG-VLESS](https://github.com/mevinuu08/AsteriskNG-VLESS): a VLESS client for Android, Windows, macOS and Linux.
 
 **Talk to us**
